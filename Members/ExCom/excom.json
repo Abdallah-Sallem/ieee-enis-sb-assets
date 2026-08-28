@@ -1,0 +1,39 @@
+{
+    "member1":
+    {"name": "Hedi Gouiaa",
+    "Role": "Chair",
+    "photo": "Hedi.png"},
+    "member2":
+    {"name": "Chahd Gharbi",
+    "Role": "Vice-Chair",
+    "photo": "Chahd.png"},
+    "member3":
+    {"name": "Ismail Kassis",
+    "Role": "Vice-Chair",
+    "photo": "Ismail.png"},
+    "member4":
+    {"name": "Melek Zouari",
+    "Role": "Treasurer",
+    "photo": "Melek.png"},
+    "member5":
+    {"name": "Eya dammak",
+    "Role": "Secretary",
+    "photo": "eya.png"},
+    "member6":
+    {"name": "Mohamed Yassine Trigui",
+    "Role": "Media Manager",
+    "photo": "Yassine.png"},
+    "member7":
+    {"name": "Ahmed Jallouli",
+    "Role": "Awards & Funds Manager",
+    "photo": "Ahmed.png"},
+    "member8":
+    {"name": "Abdallah Sallem",
+    "Role": "Project Manager",
+    "photo": "Abdallah.png"},
+
+    "member9":
+    {"name": "Islem Chouayakh",
+    "Role": "Project Manager",
+    "photo": "Islem.png"}
+}
