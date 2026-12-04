@@ -2,8 +2,7 @@ from PIL import Image
 from pathlib import Path
 
 # Folder containing your images
-input_folder = Path("Members\ExCom")
-
+input_folder = Path("Gallery")
 # Supported image formats
 extensions = {".jpg", ".jpeg", ".png", ".bmp", ".tiff", ".tif"}
 
