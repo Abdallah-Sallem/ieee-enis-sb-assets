@@ -2,7 +2,7 @@ from PIL import Image
 from pathlib import Path
 
 # Folder containing your images
-input_folder = Path("Gallery")
+input_folder = Path("Events")
 # Supported image formats
 extensions = {".jpg", ".jpeg", ".png", ".bmp", ".tiff", ".tif"}
 
